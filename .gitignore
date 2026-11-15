@@ -1,0 +1,50 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Original R files/
+Original-R-Files/
+Recovered-Datasets/
+Recovered-Models/
+**/outputs/
+private_data/
+*.Rtmp
+*.tmp
+.DS_Store
+# Original coursework and source datasets
+/1/
+/2/
+/3/
+/5/
+/6/
+/7/
+/8/
+/9/
+/10/
+/11/
+/12/
+
+# Additional source data folders
+/private_data_*/
+/private_data/
+/Recovered-Datasets/
+/Recovered-Models/
+/Original R files/
+
+# Downloaded starter archives
+/*Starter.zip
+
+# Temporary installation instructions
+/INSTALL_*.txt
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Generated lesson outputs
+**/outputs/
+
+# Temporary review file
+/git-file-review.txt
