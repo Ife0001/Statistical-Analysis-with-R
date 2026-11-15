@@ -2,11 +2,11 @@
 
 **A portfolio of applied statistical programming, inference, and visualization in R**
 
-This repository documents 11 completed and independently executable lesson projects developed from coursework in **BMI 5352: Statistical Analysis with R** at UTHealth Houston. Each project reconstructs an analysis in a standalone R script and documents the questions addressed, statistical methods, assumptions, and generated outputs.
+This repository presents 11 completed statistical analysis projects developed from coursework in BMI 5352: Statistical Analysis with R. Each project includes a standalone R script and documentation describing its analytical objectives, statistical methods, assumptions, and generated outputs.
 
 The projects progress from foundational R operations and descriptive statistics to hypothesis testing, analysis of variance, linear regression, and logistic regression. They include examples involving healthcare data, student outcomes, transport, and other applied settings.
 
-> **Project status:** All 11 lesson scripts were successfully executed and their expected output files verified locally in RStudio (R 4.5.1). Results based on supplied summary statistics are distinguished from models fitted to individual-level data. Figures shown below were selected for the public portfolio; they should be reviewed for data-use permissions before publication.
+> **Project status:** All 11 lesson scripts were successfully executed in RStudio (R 4.5.1), and their expected output files were verified. Analyses based on supplied summary statistics are distinguished from models fitted to individual-level observations. Some scripts require external datasets that are not distributed with the repository.
 
 ## Featured visualizations
 
@@ -29,6 +29,16 @@ The projects progress from foundational R operations and descriptive statistics 
 |:---:|:---:|
 | ![Fitted graduate admission probabilities](figures/q1_fitted_admission_probabilities.png) | ![Titanic survival probability by age sex and class](figures/q2_titanic_survival_by_age_sex_class.png) |
 | **Predicted probabilities from logistic regression** | **Titanic survival probabilities by passenger characteristics** |
+
+## Skills Demonstrated
+
+Statistical programming: Data manipulation, exploratory analysis, functions, and reproducible analytical workflows using R.
+Descriptive analytics: Data summaries, distributions, outlier detection, and categorical data analysis.
+Statistical inference: Confidence intervals, hypothesis testing, p-values, and interpretation of statistical uncertainty.
+Group comparisons: Independent and paired t-tests, one-way ANOVA, and chi-square tests.
+Predictive modeling: Simple and multiple linear regression, logistic regression, and model interpretation.
+Data visualization: Histograms, boxplots, scatterplots, confidence interval charts, and fitted probability curves.
+Analytical communication: Interpretation of statistical results, documentation of assumptions, and communication of findings and limitations.
 
 ## Projects
 
@@ -54,7 +64,7 @@ The projects progress from foundational R operations and descriptive statistics 
 Statistical-Analysis-with-R/
 ├── README.md
 ├── .gitignore
-├── Statistical-Analysis-with-R.Rproj   # If present in your local project
+├── Statistical-Analysis-with-R.Rproj  
 ├── figures/                             # Selected public-facing PNG charts
 ├── Lesson-01-R-Fundamentals/
 ├── Lesson-02-Categorical-Data/
@@ -83,7 +93,7 @@ source("Lesson-07-Hypothesis-Testing/lesson07.R")
 list.files("Lesson-07-Hypothesis-Testing/outputs")
 ```
 
-**Data availability and reproducibility:** Some lessons require input files that are not distributed in this public repository. The `private_data/` directory, original workspace backups, and recovered datasets/models are excluded from Git to prevent inadvertent disclosure or distribution of potentially restricted data. Consult each lesson's README for its specific input requirements. Lessons using only supplied summary statistics or built-in R data can be executed without these external files. **Successful local execution does not imply that every analysis can be reproduced from a fresh public clone without access to the permitted input datasets.**
+**Data availability and reproducibility:** Some lessons require input files that are not distributed with this repository. The `private_data/` directory, original workspace backups, and recovered datasets/models are excluded from Git to prevent inadvertent disclosure or distribution of potentially restricted data. Consult each lesson's README for its specific input requirements. Lessons using only supplied summary statistics or built-in R data can be executed without these external files. **Successful local execution does not imply that every analysis can be reproduced from a fresh public clone without access to the permitted input datasets.**
 
 ## Statistical interpretation and documentation
 
@@ -102,6 +112,8 @@ list.files("Lesson-07-Hypothesis-Testing/outputs")
 
 ## Data use and attribution
 
-This repository is an educational portfolio derived from coursework. It is not a clinical decision-support tool. Any source datasets and assignment materials remain subject to their original licenses, institutional policies, and permitted-use restrictions. The public repository intentionally omits private or potentially restricted source data.
+This repository is an educational portfolio developed from statistical analysis coursework. It is intended to demonstrate statistical programming, analytical reasoning, visualization, and reproducible research practices.
 
-Before publishing, confirm that each showcased figure is approved for public sharing, does not reveal identifiable information, and complies with dataset and assignment usage requirements.
+Original datasets, assignment materials, and other source resources remain subject to their respective licenses, institutional policies, and permitted-use restrictions. Raw datasets that may contain restricted information are excluded from the repository. Any figures shared publicly must comply with applicable data-use and privacy requirements.
+
+The analyses are provided for educational purposes and are not intended for clinical decision-making.
